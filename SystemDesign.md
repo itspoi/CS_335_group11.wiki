@@ -1,5 +1,6 @@
-Database Design
-
+# Database Design
+### Entity Relation Diagram
+[[images/erd.png]]
 
 Business Logic
 
