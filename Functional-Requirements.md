@@ -1,7 +1,5 @@
-Welcome to the group_work wiki!
-
 Functional Requirements
-1. System should be able to cancel bookings
+1. System should be able to allow customer to book and cancel bookings
 1. Booking details should be sent to users via phone number or email provided
 1. The system should be able to display and calculate total costs for each reservation
 1. Ensure one account is limited to a single user.
