@@ -2,7 +2,8 @@ PROJECT TASKS
 1. System Analysis and Planning
 
     • Identify problem
-    • System proposal
+    
+• System proposal
     • Requirement analysis
       -requirement gathering
       -requirement specification
