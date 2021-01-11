@@ -2,12 +2,16 @@
 This risk is related to the timely delivery of the desired product. They mainly indicate lagging behind on the overall progress timeline.
 Reasons for scheduling risks are but not limited to improper resource allocation, frequent project expansion, failure in the function identification 
 Finally, if they are not resolved fully it may lead to project failure and hence misuse of organization resources.
+
 **PREVENTIVE MEASURES**
 There should be proper planning, estimates, and adequate resource allocation beforehand to accommodate the timeline of the project
+
 2. **BUDGET RISKS**
 These entail monetary difficulties brought about by project financial overruns. These risks include cost overruns, improper budget tracking, mismanagement in budget handling, and improper budget estimates.
+
 **PREVENTIVE MEASURES** 
 There should be proper finance distribution and management throughout the project
+
 3. **QUALITY RISKS**
 This arises as part of a mismatch between stakeholder expectation and project implementation. Quality issues are results of poor requirements specification, inadequate user engagement, and inefficiency of the development team.
 **PREVENTIVE MEASURES**
