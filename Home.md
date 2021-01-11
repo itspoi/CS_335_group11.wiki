@@ -1,6 +1,12 @@
 # INTRODUCTION
 Tourism Reservation System is a tour reservation system that clients can use to book transport and hotels for their tour.
 
+## LINKS TO PAGES
+ - [Functional Requirements](Functional-Requirements)
+ - [Non-Functional Requirements](Non-Functional-Requirements)
+ - [Project Risks](Project-Risks)
+ - [Project Design](SystemDesign)
+
 # PROBLEM STATEMENT
 Many people tends to lose interest in tourism because of the whole process of reservation of hotels and transport as well as lacking of real details on attractiveness of the tour places. Hence the Tourism Reservation System tends to simplify planning and management of the tourism activity to client.
 
